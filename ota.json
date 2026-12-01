@@ -1,1 +1,6 @@
-{}
+{
+  "websocket": {
+    "url": "wss://api.tenclass.net/xiaozhi/v1/",
+    "token": "test-token"
+  }
+}
